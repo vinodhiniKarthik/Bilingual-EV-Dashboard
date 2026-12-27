@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="title-row"><h1 data-i18n="hi.title"></h1><button class="btn" id="clear-history" data-i18n="hi.clear"></button></div>
+<div class="panel table-wrap"><table><thead><tr><th data-i18n="hi.time"></th><th data-i18n="hi.command"></th><th data-i18n="hi.intent"></th><th data-i18n="hi.result"></th><th data-i18n="hi.reply"></th></tr></thead><tbody id="history-rows"></tbody></table>
+<p class="empty" id="history-empty" data-i18n="hi.none" hidden></p></div>
+{% endblock %}

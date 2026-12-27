@@ -1,0 +1,19 @@
+<div class="voice-status">
+  <div class="wave" id="wave" aria-hidden="true">{% for i in range(21) %}<i></i>{% endfor %}</div>
+  <p id="voice-state" role="status" data-i18n="voice.tap"></p>
+</div>
+<section class="exchange" id="exchange" hidden aria-label="Voice assistant">
+  <p class="you"><span data-i18n="voice.heard"></span>: <b id="heard"></b></p>
+  <p class="car" id="reply"></p>
+  <details>
+    <summary data-i18n="voice.pipeline"></summary>
+    <dl class="trace">
+      <div><dt data-i18n="voice.lang"></dt><dd id="t-lang"></dd></div>
+      <div><dt data-i18n="voice.concepts"></dt><dd id="t-concepts"></dd></div>
+      <div><dt data-i18n="voice.intent"></dt><dd id="t-intent"></dd></div>
+      <div><dt data-i18n="voice.confidence"></dt><dd><meter id="t-meter" min="0" max="1" low="0.6" optimum="1"></meter> <span id="t-confidence"></span></dd></div>
+      <div><dt data-i18n="voice.action"></dt><dd id="t-status"></dd></div>
+      <div><dt data-i18n="voice.latency"></dt><dd id="t-latency"></dd></div>
+    </dl>
+  </details>
+</section>

@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1 data-i18n="nav.voice"></h1>
+<p class="intro" data-i18n="home.lead"></p>
+{% include '_examples.html' %}
+<section class="panel">
+  <h2 data-i18n="home.how"></h2>
+  <ol class="flow">
+    <li><b lang="ta">பேட்டரி நிலை என்ன?</b><span>Speech to text in the browser</span></li>
+    <li><b>ta</b><span>Language detected from script</span></li>
+    <li><b>battery, status</b><span>Concepts extracted</span></li>
+    <li><b>GET_BATTERY_STATUS</b><span>Rules pick one intent</span></li>
+    <li><b lang="ta">பதில்</b><span>Dashboard update and reply</span></li>
+  </ol>
+</section>
+{% endblock %}

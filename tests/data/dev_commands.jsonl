@@ -1,0 +1,50 @@
+{"text": "What is the battery level?", "intent": "GET_BATTERY_STATUS"}
+{"text": "What is my battery percentage?", "intent": "GET_BATTERY_STATUS"}
+{"text": "Battery status", "intent": "GET_BATTERY_STATUS"}
+{"text": "Show charge level", "intent": "GET_BATTERY_STATUS"}
+{"text": "What is the range?", "intent": "GET_RANGE"}
+{"text": "How far can I go?", "intent": "GET_RANGE"}
+{"text": "Show estimated driving distance", "intent": "GET_RANGE"}
+{"text": "Show vehicle speed", "intent": "GET_SPEED"}
+{"text": "How fast am I going?", "intent": "GET_SPEED"}
+{"text": "What is the temperature?", "intent": "GET_TEMPERATURE"}
+{"text": "Battery temperature please", "intent": "GET_TEMPERATURE"}
+{"text": "Turn on the lights", "intent": "TURN_LIGHTS_ON"}
+{"text": "Turn the headlights on", "intent": "TURN_LIGHTS_ON"}
+{"text": "Enable headlights", "intent": "TURN_LIGHTS_ON"}
+{"text": "Can you turn on the lights?", "intent": "TURN_LIGHTS_ON"}
+{"text": "Turn off the lights", "intent": "TURN_LIGHTS_OFF"}
+{"text": "Disable the headlights", "intent": "TURN_LIGHTS_OFF"}
+{"text": "Are the lights on?", "intent": "GET_VEHICLE_STATUS"}
+{"text": "What is the vehicle status?", "intent": "GET_VEHICLE_STATUS"}
+{"text": "Car condition", "intent": "GET_VEHICLE_STATUS"}
+{"text": "Show battery analytics", "intent": "GET_BATTERY_ANALYTICS"}
+{"text": "Show consumption history", "intent": "GET_BATTERY_ANALYTICS"}
+{"text": "Switch to eco mode", "intent": "SET_MODE_ECO"}
+{"text": "Set normal mode", "intent": "SET_MODE_NORMAL"}
+{"text": "Activate sport mode", "intent": "SET_MODE_SPORT"}
+{"text": "Show alerts", "intent": "GET_ALERTS"}
+{"text": "Help", "intent": "HELP"}
+{"text": "What can you do?", "intent": "HELP"}
+{"text": "Don't turn on the lights", "intent": "UNKNOWN"}
+{"text": "Open the window", "intent": "UNKNOWN"}
+{"text": "பேட்டரி நிலை என்ன?", "intent": "GET_BATTERY_STATUS"}
+{"text": "எனது பேட்டரி நிலை என்ன?", "intent": "GET_BATTERY_STATUS"}
+{"text": "பேட்டரி சதவீதம் சொல்லு", "intent": "GET_BATTERY_STATUS"}
+{"text": "பயண தூரம் என்ன?", "intent": "GET_RANGE"}
+{"text": "வாகனத்தின் வேகத்தைக் காட்டு", "intent": "GET_SPEED"}
+{"text": "வேகம் என்ன?", "intent": "GET_SPEED"}
+{"text": "வெப்பநிலை என்ன?", "intent": "GET_TEMPERATURE"}
+{"text": "பேட்டரி வெப்பநிலையைக் காட்டு", "intent": "GET_TEMPERATURE"}
+{"text": "விளக்குகளை இயக்கு", "intent": "TURN_LIGHTS_ON"}
+{"text": "விளக்கை போடு", "intent": "TURN_LIGHTS_ON"}
+{"text": "விளக்குகளை அணை", "intent": "TURN_LIGHTS_OFF"}
+{"text": "விளக்குகளை அணைக்கவும்", "intent": "TURN_LIGHTS_OFF"}
+{"text": "விளக்குகள் எரிகிறதா?", "intent": "GET_VEHICLE_STATUS"}
+{"text": "வாகனத்தின் நிலை என்ன?", "intent": "GET_VEHICLE_STATUS"}
+{"text": "பேட்டரி பகுப்பாய்வைக் காட்டு", "intent": "GET_BATTERY_ANALYTICS"}
+{"text": "ஈக்கோ பயன்முறைக்கு மாற்று", "intent": "SET_MODE_ECO"}
+{"text": "சாதாரண பயன்முறை", "intent": "SET_MODE_NORMAL"}
+{"text": "எச்சரிக்கைகளைக் காட்டு", "intent": "GET_ALERTS"}
+{"text": "உதவி", "intent": "HELP"}
+{"text": "விளக்குகளை அணைக்க வேண்டாம்", "intent": "UNKNOWN"}

@@ -1,0 +1,6 @@
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:10px}
+.metrics.two{grid-template-columns:1fr 1fr}
+.stat{border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stat h2,.stat h3{font-size:.92rem;font-weight:400;color:var(--muted);margin:0}
+.stat p{margin:0}.stat output{font-size:1.8rem;font-weight:900}.stat small{margin-left:4px;color:var(--muted)}
+.muted{color:var(--muted)}

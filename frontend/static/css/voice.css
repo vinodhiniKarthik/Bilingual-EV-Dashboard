@@ -1,0 +1,23 @@
+/* Voice feedback under the header, and example chips */
+.voice-status{display:flex;align-items:center;gap:12px;justify-content:flex-end}
+#voice-state{margin:0;color:var(--muted);font-size:.9rem}
+.search #mic[aria-pressed=true]{background:var(--accent);color:#fff}
+.search #mic:disabled{opacity:.35;cursor:not-allowed}
+.wave{display:none;align-items:center;gap:3px;height:28px}
+.wave.live{display:flex}
+.wave i{width:3px;height:4px;border-radius:3px;background:var(--accent);animation:wave .9s ease-in-out infinite}
+.wave i:nth-child(3n){animation-delay:.15s}.wave i:nth-child(3n+1){animation-delay:.3s}.wave i:nth-child(4n){animation-delay:.45s}
+@keyframes wave{50%{height:24px}}
+.exchange{border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:14px 18px;margin:0 0 18px;box-shadow:0 4px 16px #00000012;overflow-wrap:anywhere}
+.exchange p{margin:0 0 4px}
+.exchange .you{color:var(--muted)}
+.exchange .car{font-size:1.2rem;font-weight:700}
+.exchange summary{color:var(--link);cursor:pointer;font-size:.92rem}
+.trace{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0 0;font-size:.88rem}
+.trace dt{color:var(--muted)}.trace dd{margin:0}
+meter{width:60px}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips button{background:#fff;border:1px solid var(--line);color:#4a5058;border-radius:999px;padding:6px 14px;font:400 .92rem var(--body);cursor:pointer}
+.chips button:hover{border-color:var(--link);color:var(--link)}
+.phrase{font-weight:700;margin-top:4px}
+#checks .btn{padding:6px 14px}

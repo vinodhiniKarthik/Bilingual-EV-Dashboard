@@ -1,0 +1,40 @@
+{"text": "How much juice is left in the battery", "intent": "GET_BATTERY_STATUS"}
+{"text": "Tell me the charge", "intent": "GET_BATTERY_STATUS"}
+{"text": "Is my battery okay", "intent": "GET_BATTERY_STATUS"}
+{"text": "How far will this take me", "intent": "GET_RANGE"}
+{"text": "What distance can I still cover", "intent": "GET_RANGE"}
+{"text": "Can I drive another fifty kilometers", "intent": "GET_RANGE"}
+{"text": "How quickly are we going", "intent": "GET_SPEED"}
+{"text": "Current speed please", "intent": "GET_SPEED"}
+{"text": "Is the pack getting hot", "intent": "GET_TEMPERATURE"}
+{"text": "Check the thermal reading", "intent": "GET_TEMPERATURE"}
+{"text": "Switch the headlamps on", "intent": "TURN_LIGHTS_ON"}
+{"text": "I need some light", "intent": "TURN_LIGHTS_ON"}
+{"text": "Headlights off please", "intent": "TURN_LIGHTS_OFF"}
+{"text": "Shut the lights", "intent": "TURN_LIGHTS_OFF"}
+{"text": "Give me a summary of the car", "intent": "GET_VEHICLE_STATUS"}
+{"text": "How is my vehicle doing", "intent": "GET_VEHICLE_STATUS"}
+{"text": "Show my energy consumption", "intent": "GET_BATTERY_ANALYTICS"}
+{"text": "Go into economy mode", "intent": "SET_MODE_ECO"}
+{"text": "Sport mode now", "intent": "SET_MODE_SPORT"}
+{"text": "Any warnings for me", "intent": "GET_ALERTS"}
+{"text": "Order a pizza", "intent": "UNKNOWN"}
+{"text": "Play some music", "intent": "UNKNOWN"}
+{"text": "Do not switch off the lights", "intent": "UNKNOWN"}
+{"text": "சார்ஜ் எவ்வளவு மீதம் இருக்கு", "intent": "GET_BATTERY_STATUS"}
+{"text": "மின்கலத்தில் எவ்வளவு இருக்கிறது", "intent": "GET_BATTERY_STATUS"}
+{"text": "இன்னும் எவ்வளவு தூரம் ஓட்டலாம்", "intent": "GET_RANGE"}
+{"text": "எத்தனை கிலோமீட்டர் போகும்", "intent": "GET_RANGE"}
+{"text": "இப்போ என்ன ஸ்பீட்ல போறோம்", "intent": "GET_SPEED"}
+{"text": "எவ்வளவு வேகமாக செல்கிறோம்", "intent": "GET_SPEED"}
+{"text": "பேட்டரி ரொம்ப சூடா இருக்கா", "intent": "GET_TEMPERATURE"}
+{"text": "லைட் போடுங்க", "intent": "TURN_LIGHTS_ON"}
+{"text": "ஹெட்லைட்டை ஆன் பண்ணு", "intent": "TURN_LIGHTS_ON"}
+{"text": "லைட்டை ஆஃப் பண்ணுங்க", "intent": "TURN_LIGHTS_OFF"}
+{"text": "வெளிச்சம் தேவை", "intent": "TURN_LIGHTS_ON"}
+{"text": "வண்டி எப்படி இருக்கு", "intent": "GET_VEHICLE_STATUS"}
+{"text": "ஆற்றல் நுகர்வைக் காட்டு", "intent": "GET_BATTERY_ANALYTICS"}
+{"text": "ஸ்போர்ட் மோடுக்கு மாற்று", "intent": "SET_MODE_SPORT"}
+{"text": "ஏதாவது எச்சரிக்கை உள்ளதா", "intent": "GET_ALERTS"}
+{"text": "ஒரு பாடல் போடு", "intent": "UNKNOWN"}
+{"text": "நாளை வானிலை எப்படி", "intent": "UNKNOWN"}

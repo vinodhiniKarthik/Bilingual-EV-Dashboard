@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-page="{{ page }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ strings.en['nav.' ~ page] }} · {{ strings.en['app.name'] }}</title>
+  <link rel="icon" href="{{ url_for('static', filename='assets/images/logo.svg') }}">
+  {% for sheet in ['main', 'components', 'dashboard', 'voice', 'analytics', 'responsive'] %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/' ~ sheet ~ '.css') }}">
+  {% endfor %}
+</head>
+<body>
+  {% set icons = url_for('static', filename='assets/icons/icons.svg') %}
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-row">
+      <a class="brand" href="/"><img src="{{ url_for('static', filename='assets/images/logo.svg') }}" alt="" width="40" height="30"><span>Your<b>Mozhi</b></span></a>
+      <nav aria-label="Main">
+        {% for key, href in [('dashboard','/dashboard'),('voice','/voice'),('analytics','/analytics'),('controls','/controls'),('history','/history'),('voicecheck','/voice-check')] %}
+        <a href="{{ href }}" data-i18n="nav.{{ key }}" {% if page == key %}aria-current="page"{% endif %}>{{ strings.en['nav.' ~ key] }}</a>
+        {% endfor %}
+      </nav>
+      <form id="command-form" class="search">
+        <label class="sr-only" for="command-input" data-i18n="ui.search"></label>
+        <input id="command-input" maxlength="200" autocomplete="off" data-i18n-placeholder="ui.search">
+        <button type="button" id="mic" data-i18n-label="voice.mic" aria-pressed="false"><svg aria-hidden="true"><use href="{{ icons }}#voice"/></svg></button>
+        <button type="submit" data-i18n-label="voice.send"><svg aria-hidden="true"><use href="{{ icons }}#search"/></svg></button>
+      </form>
+      <div class="header-icons">
+        <a href="/alerts" data-i18n-label="nav.alerts"><svg aria-hidden="true"><use href="{{ icons }}#alerts"/></svg></a>
+        <details class="lang">
+          <summary aria-label="Language"><span aria-hidden="true">A<small>அ</small></span></summary>
+          <div class="popover">
+            <button type="button" data-lang="en" data-i18n="ui.english"></button>
+            <button type="button" data-lang="ta" data-i18n="ui.tamil" lang="ta"></button>
+          </div>
+        </details>
+        <a href="/settings" data-i18n-label="nav.settings"><svg aria-hidden="true"><use href="{{ icons }}#settings"/></svg></a>
+      </div>
+    </div>
+  </header>
+  <div class="page">
+    <p class="sim-badge" data-i18n="sim.badge"></p>
+    {% include '_voice_panel.html' %}
+    <main id="main">{% block content %}{% endblock %}</main>
+  </div>
+  <aside class="help-box" id="help-box">
+    <button type="button" id="help-close" data-i18n-label="help.close">×</button>
+    <strong data-i18n="help.title"></strong><span data-i18n="help.body"></span><b data-i18n="help.word"></b>
+  </aside>
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+  <script type="application/json" id="i18n">{{ strings | tojson }}</script>
+  {% for script in ['app', 'notifications', 'voice_response', 'voice_recognition', 'command_handler'] %}
+  <script src="{{ url_for('static', filename='js/' ~ script ~ '.js') }}" defer></script>
+  {% endfor %}
+  {% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 80 820 330" role="img" aria-label="Illustration of an electric crossover">
+<defs>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3f2ff"/><stop offset=".28" stop-color="#4f9be0"/><stop offset=".62" stop-color="#1d5fa8"/><stop offset="1" stop-color="#0b2748"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17304f"/><stop offset=".5" stop-color="#060c17"/><stop offset=".52" stop-color="#1d3c60"/><stop offset="1" stop-color="#070e1a"/></linearGradient>
+<radialGradient id="tyre"><stop offset=".7" stop-color="#171d27"/><stop offset=".9" stop-color="#262e3a"/><stop offset="1" stop-color="#0a0d12"/></radialGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f7fd"/><stop offset=".5" stop-color="#8ea3bd"/><stop offset="1" stop-color="#3e5270"/></linearGradient>
+<linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#bff8ff" stop-opacity=".75"/><stop offset="1" stop-color="#35e4e0" stop-opacity="0"/></linearGradient>
+<radialGradient id="shadow"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+</defs>
+
+<ellipse cx="462" cy="382" rx="410" ry="26" fill="url(#shadow)"/>
+
+<path d="M82 318 C76 282 84 236 112 214 C170 196 210 130 318 108 C420 90 520 100 596 148 C630 170 662 192 704 200 C768 210 816 226 834 252 C850 274 852 308 838 330 L790 342 C786 290 750 254 704 254 C656 254 620 292 618 344 L330 344 C328 292 292 254 244 254 C196 254 160 292 158 340 L100 336 Z" fill="url(#body)"/>
+<path d="M190 206 C232 154 270 128 336 119 C420 108 500 116 566 154 C590 168 606 182 626 196 C500 200 320 204 190 206Z" fill="url(#glass)" stroke="#b9d6f5" stroke-width="2"/>
+<path d="M392 113 L404 203 M502 122 L522 200" stroke="#0a1424" stroke-width="10"/>
+<path d="M112 232 C300 218 600 218 828 252" stroke="#fff" stroke-opacity=".6" stroke-width="2.5" fill="none"/>
+
+<path d="M322 344 L626 344 L620 330 L328 330Z" fill="#081120"/>
+<path d="M394 207 C386 250 390 300 404 328 M512 205 C520 248 520 296 510 328" stroke="#0c1d38" stroke-width="2" fill="none"/>
+<rect x="426" y="232" width="42" height="7" rx="3.5" fill="#cfe4fb"/><rect x="538" y="232" width="42" height="7" rx="3.5" fill="#cfe4fb"/>
+<path d="M590 190 C612 178 634 182 638 196 L606 202Z" fill="#1c3f72"/>
+<path d="M776 232 C800 236 822 246 832 258 L796 254Z" fill="#dffcff"/>
+<path d="M90 236 L126 228 L122 242 L88 252Z" fill="#ff5d6c"/>
+<g transform="translate(244 324)"><circle r="66" fill="#05080d"/><circle r="63" fill="url(#tyre)"/><circle r="45" fill="url(#rim)" stroke="#c9d8ea" stroke-width="1.5"/><circle r="39" fill="#0b1422"/><path transform="rotate(0)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(36)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(72)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(108)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(144)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(180)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(216)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(252)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(288)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(324)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><circle r="12" fill="url(#rim)"/><circle r="5" fill="#d5dde8"/></g><g transform="translate(704 324)"><circle r="66" fill="#05080d"/><circle r="63" fill="url(#tyre)"/><circle r="45" fill="url(#rim)" stroke="#c9d8ea" stroke-width="1.5"/><circle r="39" fill="#0b1422"/><path transform="rotate(0)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(36)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(72)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(108)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(144)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(180)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(216)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(252)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(288)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><path transform="rotate(324)" d="M-4 -8 L-9 -39 L-1 -40 L4 -9 Z" fill="url(#rim)"/><circle r="12" fill="url(#rim)"/><circle r="5" fill="#d5dde8"/></g>
+</svg>

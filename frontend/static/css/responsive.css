@@ -1,0 +1,19 @@
+@media (max-width:1450px){.help-box{top:auto;bottom:16px}}
+@media (max-width:1250px){
+  .header-row{flex-wrap:wrap;gap:10px 16px}
+  nav{order:3;width:100%;overflow-x:auto;gap:20px}
+}
+@media (max-width:800px){
+  .cards,.grid-2{grid-template-columns:minmax(0,1fr)}
+  .search{order:2;flex-basis:100%;max-width:none}
+  .brand{font-size:1.35rem}.header-icons{margin-left:auto;gap:2px}
+  .popover{right:-36px}
+  .card{gap:14px;padding:16px;min-height:0}
+  .page{padding:12px 14px 40px}
+  h1{font-size:1.5rem}
+  .site-header{position:static}
+  .help-box{display:none}
+  .sort,.sort select{width:100%}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:1550px){nav{gap:16px}.header-row{gap:18px}nav a{font-size:.8rem}}

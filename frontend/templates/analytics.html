@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1 data-i18n="an.title"></h1>
+<section class="metrics">
+  {% for key, id, unit in [('distance','distance_km','km'),('energy','energy_used_kwh','kWh'),('eff','avg_efficiency_km_per_kwh','km/kWh'),('avgspeed','avg_speed_kmh','km/h'),('maxtemp','max_temperature_c','°C'),('empty','minutes_to_empty','min')] %}
+  <article class="stat"><h2 data-i18n="an.{{ key }}"></h2><p><output id="m-{{ id }}">–</output><small>{{ unit }}</small></p></article>
+  {% endfor %}
+</section>
+<p class="muted" data-i18n="an.formula"></p>
+<section class="grid-2 even">
+  {% for key, id in [('soc','c-soc'),('rangec','c-range'),('speedc','c-speed'),('tempc','c-temp')] %}
+  <div class="panel"><h2 data-i18n="an.{{ key }}"></h2><div class="chart-box"><canvas id="{{ id }}"></canvas></div></div>
+  {% endfor %}
+</section>
+<h2 data-i18n="an.commands"></h2>
+<section class="grid-2 even">
+  <div class="panel"><div class="metrics two"><article class="stat"><h3 data-i18n="an.total"></h3><p><output id="v-total">0</output></p></article><article class="stat"><h3 data-i18n="an.success"></h3><p><output id="v-success">–</output><small>%</small></p></article></div></div>
+  <div class="panel"><h3 data-i18n="an.intents"></h3><div class="chart-box tall"><canvas id="c-intents"></canvas></div></div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='vendor/chart.umd.min.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/battery_monitor.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/analytics.js') }}" defer></script>
+{% endblock %}

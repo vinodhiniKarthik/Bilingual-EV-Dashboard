@@ -1,0 +1,73 @@
+{% extends 'base.html' %}
+{% block content %}
+{% set img = 'assets/images/' %}
+<h1 data-i18n="dash.title"></h1>
+<p class="intro" data-i18n="dash.desc"></p>
+<details class="more"><summary data-i18n="dash.more"></summary><p data-i18n="home.note"></p></details>
+
+<section class="toolbar">
+  <div>
+    <h2 data-i18n="bar.controls"></h2>
+    <p class="actions">
+      <button class="btn" data-lights="on" data-i18n="bar.lightson"></button>
+      <button class="btn" data-lights="off" data-i18n="bar.lightsoff"></button>
+      {% for m in ['eco','normal','sport'] %}<button class="btn" data-mode="{{ m }}" data-i18n="mode.{{ m }}"></button>{% endfor %}
+      <button class="btn" data-sim="stop" data-i18n="bar.park"></button>
+      <button class="btn" data-sim="start" data-i18n="bar.drive"></button>
+    </p>
+  </div>
+  <div class="sort">
+    <h2><label for="scenario" data-i18n="ctl.scenario"></label></h2>
+    <select id="scenario" data-autoload>{% for s in ['normal','highway','low_battery','overheating','stopped'] %}<option value="{{ s }}" data-i18n="scn.{{ s }}"></option>{% endfor %}</select>
+  </div>
+</section>
+
+<h2 class="section-title" data-i18n="cards.title"></h2>
+<section class="cards">
+  <article class="card">
+    <img src="{{ url_for('static', filename=img ~ 'ev_red.svg') }}" alt="">
+    <div><h3><a href="/analytics" data-i18n="dash.battery"></a></h3>
+      <p class="value"><output id="battery-pct">–</output>%</p>
+      <p class="note"><span id="battery-kwh">–</span> <span data-i18n="dash.kwh"></span></p>
+      <a class="more-link" href="/analytics" data-i18n="link.analytics"></a></div>
+  </article>
+  <article class="card">
+    <img src="{{ url_for('static', filename=img ~ 'ev_lime.svg') }}" alt="">
+    <div><h3><a href="/analytics" data-i18n="dash.range"></a></h3>
+      <p class="value"><output id="range">–</output> km</p>
+      <p class="note" data-i18n="note.range"></p>
+      <a class="more-link" href="/analytics" data-i18n="link.analytics"></a></div>
+  </article>
+  <article class="card">
+    <img src="{{ url_for('static', filename=img ~ 'ev_blue.svg') }}" alt="">
+    <div><h3><a href="/controls" data-i18n="dash.speed"></a></h3>
+      <p class="value"><output id="speed">–</output> <span id="speed-unit">km/h</span></p>
+      <p class="note"><span data-i18n="dash.status"></span>: <b id="status">–</b></p>
+      <a class="more-link" href="/controls" data-i18n="link.controls"></a></div>
+  </article>
+  <article class="card">
+    <img src="{{ url_for('static', filename=img ~ 'ev_graphite.svg') }}" alt="">
+    <div><h3><a href="/alerts" data-i18n="dash.temp"></a></h3>
+      <p class="value"><output id="temperature">–</output> °C</p>
+      <p class="note"><span data-i18n="dash.odo"></span> <span id="odometer">–</span> km</p>
+      <a class="more-link" href="/alerts" data-i18n="link.alerts"></a></div>
+  </article>
+  <article class="card">
+    <div class="thumb">{% include '_car_top.html' %}</div>
+    <div><h3><a href="/controls" data-i18n="dash.lights"></a></h3>
+      <p class="value" id="lights">–</p>
+      <p class="note"><span data-i18n="dash.mode"></span>: <b id="mode">–</b></p>
+      <a class="more-link" href="/controls" data-i18n="link.controls"></a></div>
+  </article>
+  <article class="card alerts-card">
+    <div><h3><a href="/alerts" data-i18n="dash.alerts"></a></h3><ul class="alert-list" id="alert-list"></ul></div>
+  </article>
+</section>
+{% include '_examples.html' %}
+<section class="panel"><h2 data-i18n="dash.trend"></h2><div class="chart-box"><canvas id="trend"></canvas></div></section>
+{% endblock %}
+{% block scripts %}
+{% for s in ['vendor/chart.umd.min', 'js/battery_monitor', 'js/dashboard', 'js/vehicle_controls'] %}
+<script src="{{ url_for('static', filename=s ~ '.js') }}" defer></script>
+{% endfor %}
+{% endblock %}

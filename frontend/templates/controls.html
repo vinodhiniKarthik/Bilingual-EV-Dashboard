@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1 data-i18n="ctl.title"></h1>
+<section class="grid-2">
+  <div class="panel">
+    <figure class="stage">{% include '_car_top.html' %}<figcaption><span data-i18n="dash.status"></span>: <b id="status">–</b></figcaption></figure>
+  </div>
+  <div class="stack">
+    <div class="panel"><h2 data-i18n="ctl.lights"></h2>
+      <p class="actions"><button class="btn" data-lights="on" data-i18n="ctl.turnon"></button><button class="btn" data-lights="off" data-i18n="ctl.turnoff"></button></p></div>
+    <div class="panel"><h2 data-i18n="ctl.mode"></h2>
+      <p class="actions">{% for m in ['eco','normal','sport'] %}<button class="btn" data-mode="{{ m }}" data-i18n="mode.{{ m }}"></button>{% endfor %}</p></div>
+    <div class="panel"><h2 data-i18n="ctl.sim"></h2>
+      <p class="actions"><button class="btn" data-sim="start" data-i18n="ctl.start"></button><button class="btn" data-sim="stop" data-i18n="ctl.stop"></button></p>
+      <label for="scenario" data-i18n="ctl.scenario"></label>
+      <p class="actions"><select id="scenario">{% for s in ['normal','highway','low_battery','overheating','stopped'] %}<option value="{{ s }}" data-i18n="scn.{{ s }}"></option>{% endfor %}</select><button class="btn" id="load-scenario" data-i18n="ctl.load"></button></p>
+      <p class="muted" data-i18n="ctl.scenarionote"></p></div>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/dashboard.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/vehicle_controls.js') }}" defer></script>
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1 data-i18n="st.title"></h1>
+<form class="panel settings" id="settings-form">
+  <label><span data-i18n="st.language"></span><select name="language"><option value="en">English</option><option value="ta">தமிழ்</option></select></label>
+  <label><span data-i18n="st.unit"></span><select name="speed_unit"><option value="kmh">km/h</option><option value="mph">mph</option></select></label>
+  <label class="check"><input type="checkbox" name="voice_enabled"><span data-i18n="st.voice"></span></label>
+  <label class="check"><input type="checkbox" name="online_tamil_voice"><span data-i18n="st.onlinevoice"></span></label>
+  <label><span data-i18n="st.rate"></span><input type="range" name="speech_rate" min="0.5" max="2" step="0.1"></label>
+  <label class="check"><input type="checkbox" name="alerts_enabled"><span data-i18n="st.alerts"></span></label>
+  <label><span data-i18n="st.low"></span><input type="number" name="low_battery_threshold" min="5" max="50"></label>
+  <label><span data-i18n="st.critical"></span><input type="number" name="critical_battery_threshold" min="1" max="30"></label>
+  <label><span data-i18n="st.temp"></span><input type="number" name="high_temperature_limit" min="30" max="70"></label>
+  <p class="actions"><button class="btn primary" type="submit" data-i18n="st.save"></button><button class="btn" type="button" id="reset-sim" data-i18n="st.reset"></button></p>
+</form>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1 data-i18n="vc.title"></h1>
+<p class="intro" data-i18n="vc.intro"></p>
+<div class="panel table-wrap">
+  <table>
+    <thead><tr><th data-i18n="vc.check"></th><th data-i18n="vc.action"></th><th data-i18n="vc.detail"></th><th data-i18n="vc.result"></th></tr></thead>
+    <tbody id="checks"></tbody>
+  </table>
+</div>
+<p class="actions"><button class="btn primary" type="button" id="download-report" data-i18n="vc.download"></button></p>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/voice_check.js') }}" defer></script>{% endblock %}
